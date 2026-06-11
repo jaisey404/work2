@@ -13,13 +13,13 @@ class Work {
 
 
 
-        System.out.println("                   T                      ");
+        System.out.println("                   T                    zkk ");
         System.out.println("                  TTT                      ");
         System.out.println("                 TTTTT                       ");
         System.out.println("                TTTTTTT                       ");
         System.out.println("               TTTTTTTTT                        ");
-        System.out.println("              TTTTTTTTTTTT                          ");
-        System.out.println("             TTTTTTTTTTTTTT                           ");
-        System.out.println("            TTTTTTTTTTTTTTTT                            ");
+        System.out.println("              TTTTTTTTTTTT                        ");
+        System.out.println("             TTTTTTTTTTTTTT                         ");
+        System.out.println("            TTTTTTTTTTTTTTTT                          ");
     }
 }
